@@ -3,7 +3,7 @@ module github.com/cloud-boot/uki
 go 1.27.4
 
 require (
-	github.com/cloud-boot/init v0.0.0-20261127175033-9dcbb3f5c5fd
+	github.com/cloud-boot/init v0.0.0-20261202052302-d0788948cc92
 	github.com/go-coff/peln v0.6.0
 	github.com/go-diskimages/diskimage v0.0.0-20261105143857-67d401a491b4
 	github.com/opencontainers/image-spec v1.1.1
@@ -34,7 +34,7 @@ require (
 	github.com/go-filesystems/apfs v0.5.0 // indirect
 	github.com/go-filesystems/btrfs v0.7.1 // indirect
 	github.com/go-filesystems/exfat v0.4.1 // indirect
-	github.com/go-filesystems/ext4 v0.7.4 // indirect
+	github.com/go-filesystems/ext4 v0.8.0 // indirect
 	github.com/go-filesystems/fat32 v0.13.0 // indirect
 	github.com/go-filesystems/hfsplus v0.5.0 // indirect
 	github.com/go-filesystems/inflight v0.6.0 // indirect
