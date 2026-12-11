@@ -3,7 +3,7 @@ module github.com/cloud-boot/uki
 go 1.27.4
 
 require (
-	github.com/cloud-boot/init v0.0.0-20261202052302-d0788948cc92
+	github.com/cloud-boot/init v0.0.0-20261211010419-fe6a16980343
 	github.com/go-coff/peln v0.6.0
 	github.com/go-diskimages/diskimage v0.0.0-20261105143857-67d401a491b4
 	github.com/opencontainers/image-spec v1.1.1
@@ -51,8 +51,8 @@ require (
 	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
