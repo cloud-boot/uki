@@ -1,5 +1,5 @@
-github.com/cloud-boot/init v0.0.0-20261217145236-e6b4789d9ff6 h1:fE+FzZRUHcR6B+ykJEnLEOWByXAH7JlCBvWA+lKqDlc=
-github.com/cloud-boot/init v0.0.0-20261217145236-e6b4789d9ff6/go.mod h1:w3/C9f8EsJQuYP9yFUWovns+hSocsvWF1LGuUmqLiqQ=
+github.com/cloud-boot/init v0.0.0-20261224173235-301ea81c3581 h1:jCfh/KniC+UeRzUxfy87aRdHp4fC64UrjtYtPE8twiU=
+github.com/cloud-boot/init v0.0.0-20261224173235-301ea81c3581/go.mod h1:Z/vrS90Vqiim4WWBw57GYQh1LjtK+l9poTKRRK1UyIQ=
 github.com/cpuguy83/go-md2man/v2 v2.0.6/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/go-bootloaders/grub v0.0.0-20261103230955-2165fafb7144 h1:wwjTuC19Kzeu0y4WSH7/hbmF8irivvkJW3qIaRKTroA=
 github.com/go-bootloaders/grub v0.0.0-20261103230955-2165fafb7144/go.mod h1:C6Z1lU1G6fBd1xiT/PQdZsMrN1F1HJ/4wxKVyw1xuxE=
