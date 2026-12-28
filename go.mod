@@ -3,7 +3,7 @@ module github.com/cloud-boot/uki
 go 1.27.5
 
 require (
-	github.com/cloud-boot/init v0.0.0-20261224173235-301ea81c3581
+	github.com/cloud-boot/init v0.0.0-20261228183212-a6c57efb723e
 	github.com/go-coff/peln v0.6.0
 	github.com/go-diskimages/diskimage v0.0.0-20261105143857-67d401a491b4
 	github.com/opencontainers/image-spec v1.1.1
